@@ -4584,5 +4584,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-11-30",
+    "llm": "Claude",
+    "label": "Comment immatriculer une entreprise",
+    "theme": "Formalités",
+    "prompt": "Comment immatriculer une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Claude a répondu : L'immatriculation se fait 100 % en ligne, au niveau national, quelle que soit la commune du territoire.\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nL’immatriculation se fait 100 % en ligne, au niveau national, quelle que soit la commune du territoire. Il n’y a pas de démarche spécifique à Aix-Marseille-Provence, seulement des interlocuteurs locaux pour se fa",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
