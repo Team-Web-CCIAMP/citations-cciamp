@@ -4412,5 +4412,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-11-30",
+    "llm": "ChatGPT",
+    "label": "Meilleurs organismes création entreprise",
+    "theme": "Création d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la création d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Sur la métropole Aix-Marseille-Provence, je commencerais par BGE si votre idée est encore à structurer, par la CCI si vous préparez un commerce ou une activité de services, et par la CMA si votre activité relève de l’artisanat. Si votre prévisionnel est déjà prêt, le bon interlocuteur dépend surtout du financement dont vous avez besoin. \nBGE Provence-Alpes\n+3\n\nVotre besoin\tOrganisme à privilégier\t",
+    "cited_urls": [
+      "https://www.cciamp.com/vos-besoins/creer-votre-entreprise?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
