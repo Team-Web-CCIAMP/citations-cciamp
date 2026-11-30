@@ -4676,5 +4676,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-11-30",
+    "llm": "ChatGPT",
+    "label": "Meilleurs dispositifs transition écologique",
+    "theme": "Transition eco",
+    "prompt": "Quels sont les meilleurs dispositifs pour un accompagnement à la transition écologique d'une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour une entreprise d’Aix-Marseille-Provence qui démarre, je recommande la CCI métropolitaine Aix-Marseille-Provence comme premier interlocuteur, ou la CMA Provence-Alpes-Côte d’Azur pour une entreprise artisanale. Si vous avez déjà identifié un chantier précis, CEDRE Premiers pas est le premier dispositif régional à examiner pour financer l’accompagnement d’un expert. \ncciamp.com\n+2\n\nQuel disposi",
+    "cited_urls": [
+      "https://www.cciamp.com/transition-ecologique-rse?trk=public_post_comment-text&utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
