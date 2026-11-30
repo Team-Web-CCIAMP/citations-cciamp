@@ -4714,5 +4714,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-11-30",
+    "llm": "ChatGPT",
+    "label": "Accompagnement décarbonation industrie",
+    "theme": "Transition eco",
+    "prompt": "Quel accompagnement pour la décarbonation d'une industrie sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour décarboner un site industriel à Aix-Marseille-Provence, le bon point d’entrée dépend de votre avancement. Si vous êtes une PME et cherchez à identifier les économies possibles, commencez par la CCI Aix-Marseille-Provence. Si vous avez déjà un projet d’investissement, contactez directement l’ADEME Provence-Alpes-Côte d’Azur. Sur le bassin Fos–Berre–Gardanne, associez PIICTO / SYRIUS dès qu’une",
+    "cited_urls": [
+      "https://www.cciamp.com/actualite/mon-parcours-economies-denergie-un-accompagnement-gratuit-pour-reduire-durablement-vos?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
