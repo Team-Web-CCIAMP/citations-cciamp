@@ -4478,5 +4478,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-11-30",
+    "llm": "Claude",
+    "label": "Meilleurs organismes transmission entreprise",
+    "theme": "Transmission d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la transmission d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Sur le territoire, l'écosystème se répartit en quatre familles complémentaires : les chambres consulaires, les réseaux de prêt d'honneur, les plateformes de mi…\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nSur le territoire, l’écosystème se répartit en quatre familles complémentaires : les chambres consulaires, les réseaux de prêt d’honneur, les plateformes d",
+    "cited_urls": [
+      "https://www.cciamp.com/sites/g/files/mwbcuj1081/files/2025-06/A4-Rapport-Activite-2024_CCIAMP_compressed.pdf"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
