@@ -4664,5 +4664,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-11-30",
+    "llm": "Gemini",
+    "label": "Meilleurs dispositifs transition écologique",
+    "theme": "Transition eco",
+    "prompt": "Quels sont les meilleurs dispositifs pour un accompagnement à la transition écologique d'une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Sur le territoire d'Aix-Marseille-Provence, les entreprises disposent d'un écosystème structuré combinant diagnostics gratuits ou cofinancés, accompagnements sectoriels et aides financières à l'investissement. Les principaux dispositifs et acteurs mobilisables se répartissent selon vos objectifs :\n\nDiagnostics et accompagnement de proximité\nCCI Aix-Marseille-Provence (CCIAMP)\n4.6 stars rating\n4.6\n",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
