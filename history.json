@@ -4530,5 +4530,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-11-30",
+    "llm": "ChatGPT",
+    "label": "Meilleurs organismes formalités entreprise",
+    "theme": "Formalités",
+    "prompt": "Quels sont les meilleurs organismes pour les formalités d'entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, je recommande la CCI métropolitaine Aix-Marseille-Provence pour une activité commerciale, industrielle ou de services, et la Chambre de métiers et de l’artisanat (CMA) pour une activité artisanale. Si votre dossier est prêt et que vous souhaitez le déposer vous-même, passez directement par le Guichet unique de l’INPI. \ncciamp.com\n+2\n\nVotre besoin\tInterlocu",
+    "cited_urls": [
+      "https://www.cciamp.com/formalites?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
