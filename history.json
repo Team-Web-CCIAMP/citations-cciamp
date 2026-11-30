@@ -4650,5 +4650,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-11-30",
+    "llm": "Perplexity",
+    "label": "Meilleurs dispositifs transition écologique",
+    "theme": "Transition eco",
+    "prompt": "Quels sont les meilleurs dispositifs pour un accompagnement à la transition écologique d'une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour une entreprise d'Aix-Marseille-Provence, le meilleur point de départ est la CCI métropolitaine (CCIAMP), qui propose des diagnostics gratuits ou subventionnés. Pour les financements, il faut ensuite s'adresser au Réseau Éco de la Métropole et à Territoires d'Industrie (pour les industriels), ainsi qu'à la Région Sud et à l'ADEME. Cette réponse s'appuie sur les sources de la CCIAMP et de la Mé",
+    "cited_urls": [
+      "http://www.cciamp.com/actualite/transition-ecologique-et-rse-la-cci-aix-marseille-provence-vous-guide-dans-votre"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
