@@ -4702,5 +4702,17 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-11-30",
+    "llm": "Claude",
+    "label": "Accompagnement décarbonation industrie",
+    "theme": "Transition eco",
+    "prompt": "Quel accompagnement pour la décarbonation d'une industrie sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Un industriel du territoire peut avancer par étapes : un diagnostic d'abord, puis des études, puis l'investissement.\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nUn industriel du territoire peut avancer par étapes : un diagnostic d’abord, puis des études, puis l’investissement. Il peut aussi rejoindre les dynamiques collectives propres à la zone Fos-Berre.\n\n1",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
