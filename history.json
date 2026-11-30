@@ -4374,5 +4374,17 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-11-30",
+    "llm": "Claude",
+    "label": "Meilleurs organismes création entreprise",
+    "theme": "Création d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la création d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Il n'y a pas un « meilleur » organisme : le bon choix dépend du profil du projet.\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nIl n’y a pas un « meilleur » organisme : le bon choix dépend du profil du projet. Les acteurs clés du territoire se répartissent ainsi.\n\nLe cadre commun\n\nLa Région Sud porte « Mon Projet d’Entreprise », un parcours d’accompagnement co",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
