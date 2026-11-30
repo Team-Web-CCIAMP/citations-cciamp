@@ -4386,5 +4386,17 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-11-30",
+    "llm": "Gemini",
+    "label": "Meilleurs organismes création entreprise",
+    "theme": "Création d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la création d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Le territoire Aix-Marseille-Provence dispose d'un écosystème entrepreneurial riche et structuré, regroupant des organismes consulaires, des réseaux d'accompagnement et de financement, ainsi que des incubateurs et accélérateurs adaptés au stade et à la nature de votre projet.\n\nChambres consulaires et réseaux d'accompagnement généraliste\nCCI Aix-Marseille-Provence (CCIAMP)\n4.6 stars rating\n4.6\n📍 Ch",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
