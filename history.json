@@ -4426,5 +4426,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-11-30",
+    "llm": "ChatGPT",
+    "label": "Meilleurs organismes reprise entreprise",
+    "theme": "Reprise d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la reprise d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Sur le territoire d’Aix-Marseille-Provence, je commencerais par la CCI métropolitaine pour un commerce, une entreprise de services ou une PME, et par la CMA pour une entreprise artisanale. Si vous cherchez déjà une PME à racheter, le C.R.A. Aix-Marseille est un bon deuxième contact pour rencontrer des cédants. \nParcours Mon Projet d’Entreprise Reprise\n+2\n\nVotre besoin\tOrganisme à privilégier\tCe qu",
+    "cited_urls": [
+      "https://www.cciamp.com/produit/accompagnement-la-reprise-dentreprise-parcours-mon-projet-dentreprise-reprise?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
