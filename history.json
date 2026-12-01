@@ -5184,5 +5184,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Perplexity",
+    "label": "Accompagnement transition numérique",
+    "theme": "Transformation numérique",
+    "prompt": "Quel accompagnement pour la transition numérique en entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, plusieurs acteurs publics et consulaires proposent un accompagnement à la transition numérique. Ils couvrent le diagnostic, le conseil, la formation et le financement.\n\nCCI Aix-Marseille-Provence (CCIAMP)\n\nLa CCIAMP accompagne les entreprises de la Métropole sur la facturation électronique, la cybersécurité, l'IA et les certificats ChamberSign. Elle propos",
+    "cited_urls": [
+      "https://www.cciamp.com/transformation-numerique"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
