@@ -4872,5 +4872,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Gemini",
+    "label": "Meilleurs organismes transmission entreprise",
+    "theme": "Transmission d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la transmission d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "incomplete",
+    "excerpt": "Sur le territoire de la Métropole d'Aix-Marseille-Provence\nCliquer pour ouvrir le panneau latéral et obtenir plus d'informations\n, plusieurs acteurs institutionnels, réseaux d'entrepreneurs et professionnels du chiffre accompagnent les cédants et les repreneurs à chaque étape d'une transmission d'entreprise.\n\nActeurs institutionnels et financement\nCCI Aix-Marseille-Provence (CCIAMP)\n4.6 stars rati",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
