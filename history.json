@@ -5106,5 +5106,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Claude",
+    "label": "Formations cybersécurité TPE",
+    "theme": "Transformation numérique",
+    "prompt": "Quelles sont les meilleures formations en cybersécurité pour les TPE sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Sur le territoire, deux organismes consulaires couvrent l'essentiel de l'offre adaptée aux TPE, à des niveaux différents.\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nSur le territoire, deux organismes consulaires couvrent l’essentiel de l’offre adaptée aux TPE, à des niveaux différents.\n\nPour monter en compétence (parcours certifiant)\n\nCCI Formation Aix-Mars",
+    "cited_urls": [
+      "https://formationpro.cciamp.com/formations/digital-webmarketing/formation-referent-cybersecurite-aix-marseille/?pdf=1"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
