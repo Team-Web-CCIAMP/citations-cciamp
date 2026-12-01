@@ -4898,5 +4898,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Gemini",
+    "label": "Meilleurs organismes formalités entreprise",
+    "theme": "Formalités",
+    "prompt": "Quels sont les meilleurs organismes pour les formalités d'entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, les formalités d'entreprise (création, modification, radiation) passent légalement par le Guichet unique des formalités des entreprises opéré par l'INPI, mais plusieurs organismes locaux et consulaires jouent un rôle clé pour l'accompagnement, le conseil, le suivi des dossiers ou la gestion des registres.\n\nOrganismes consulaires (Commerce, Industrie, Servi",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
