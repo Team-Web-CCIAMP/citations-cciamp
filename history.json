@@ -5452,5 +5452,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Gemini",
+    "label": "Formation techniques de vente",
+    "theme": "Développer mon activité",
+    "prompt": "Où suivre une formation en techniques de vente sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Sur le territoire d'Aix-Marseille-Provence, vous pouvez suivre une formation en techniques de vente auprès d'organismes consulaires, d'écoles en alternance et de centres de formation continue à Marseille et à Aix-en-Provence.\n\nÀ Marseille\nCCI Formation Aix-Marseille-Provence\n4.7 stars rating\n4.7\n🏫 Centre de formation\nOpen\n· Closes 6:00 PM\n\nCCI Formation Aix-Marseille-Provence\nCliquer pour ouvrir ",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
