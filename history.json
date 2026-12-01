@@ -4988,5 +4988,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "ChatGPT",
+    "label": "Comment immatriculer une entreprise",
+    "theme": "Formalités",
+    "prompt": "Comment immatriculer une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour immatriculer une entreprise sur le territoire Aix-Marseille-Provence, déposez votre dossier en ligne sur le Guichet unique des formalités des entreprises, géré par l’INPI. La procédure est la même quelle que soit la commune où vous domiciliez votre entreprise. Le guichet transmet votre dossier aux organismes compétents. \nentreprendre.service-public.gouv.fr\n+1\n\n1. Préparer votre dossier\nForme ",
+    "cited_urls": [
+      "https://www.cciamp.com/nos-solutions/simplifier-mes-formalites/creer-et-immatriculer-mon-entreprise?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
