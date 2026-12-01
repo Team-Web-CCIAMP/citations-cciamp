@@ -5002,5 +5002,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Claude",
+    "label": "Meilleurs dispositifs transition écologique",
+    "theme": "Transition eco",
+    "prompt": "Quels sont les meilleurs dispositifs pour un accompagnement à la transition écologique d'une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Voici un panorama des dispositifs à mobiliser, classés selon le niveau de maturité de l'entreprise.\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nVoici un panorama des dispositifs à mobiliser, classés selon le niveau de maturité de l’entreprise.\n\nÉchéance proche : l’appel à projets CEDRE Ambition de la Région Sud est mobilisable jusqu’au 11 décembre 2026. \nles",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
