@@ -5066,5 +5066,17 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Claude",
+    "label": "Accompagnement décarbonation industrie",
+    "theme": "Transition eco",
+    "prompt": "Quel accompagnement pour la décarbonation d'une industrie sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Sur le territoire, l'accompagnement à la décarbonation industrielle s'organise en quatre étapes : se faire orienter, faire un diagnostic, passer à l'investisse…\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nSur le territoire, l’accompagnement à la décarbonation industrielle s’organise en quatre étapes : se faire orienter, faire un diagnostic, passer à l’invest",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
