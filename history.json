@@ -5288,5 +5288,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Perplexity",
+    "label": "Recruter un alternant (local)",
+    "theme": "RH",
+    "prompt": "Comment recruter un alternant sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour recruter un alternant dans le territoire Aix-Marseille-Provence, il faut définir votre besoin, contacter votre OPCO, diffuser l'offre auprès des CFA et des écoles locales, puis signer le contrat et demander les aides. Les étapes ci-dessous s'appuient sur les sources locales trouvées. Les montants des aides et les démarches de dépôt du contrat ne figurent pas dans ces sources, donc vérifiez-le",
+    "cited_urls": [
+      "https://www.cciamp.com/recruter-un-jeune-en-alternance"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
