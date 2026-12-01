@@ -5198,5 +5198,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Claude",
+    "label": "Formations intelligence artificielle",
+    "theme": "Transformation numérique",
+    "prompt": "Quelles sont les meilleures formations en intelligence artificielle sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Il n'existe pas de classement officiel, donc tout dépend du profil visé.\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nIl n’existe pas de classement officiel, donc tout dépend du profil visé. Voici les principales options du territoire, réparties par public.\n\nFormations diplômantes (profil technique, Bac+3 à Bac+5)\n\nAix-Marseille Université propose un Master i",
+    "cited_urls": [
+      "https://formationpro.cciamp.com/formations/digital-webmarketing/formation-utiliser-lintelligence-artificielle-generative-iag-pour-ameliorer-son-efficacite-professionnelle-par-un-usage-responsable/?pdf=1"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
