@@ -5028,5 +5028,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "ChatGPT",
+    "label": "Meilleurs dispositifs transition écologique",
+    "theme": "Transition eco",
+    "prompt": "Quels sont les meilleurs dispositifs pour un accompagnement à la transition écologique d'une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour une TPE ou PME d’Aix-Marseille-Provence, la CCI métropolitaine est le meilleur point d’entrée si les priorités restent à définir. Si vous avez déjà un objectif précis, vous pouvez aller directement vers le dispositif correspondant. Pour une entreprise artisanale, je commencerais par le diagnostic de la CMA. \ncciamp.com\n+1\n\nVotre priorité\tDispositif à privilégier\tCe que vous obtenez\nFaire un p",
+    "cited_urls": [
+      "https://www.cciamp.com/transition-ecologique-rse?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
