@@ -5212,5 +5212,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Gemini",
+    "label": "Formations intelligence artificielle",
+    "theme": "Transformation numérique",
+    "prompt": "Quelles sont les meilleures formations en intelligence artificielle sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Le territoire d'Aix-Marseille-Provence propose une offre variée en intelligence artificielle (IA), science des données et ingénierie numérique, allant des diplômes universitaires et écoles d'ingénieurs aux cursus professionnalisants par projets et en alternance.\n\nUniversité et Grandes Écoles d'Ingénieurs\nFaculté des Sciences - Aix-Marseille Université\n4.5 stars rating\n4.5\n🎓 Université\n\nFaculté de",
+    "cited_urls": [],
+    "domain_cited_as_source": false,
+    "domain_mentioned_in_text": false
   }
 ]
