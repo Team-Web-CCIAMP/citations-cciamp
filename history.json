@@ -4766,5 +4766,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Perplexity",
+    "label": "Meilleurs organismes création entreprise",
+    "theme": "Création d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la création d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, le réseau est dense. Le plus efficace est de commencer par un interlocuteur généraliste (CCI, Métropole ou BGE), qui vous orientera ensuite vers les structures spécialisées.\n\nInterlocuteurs généralistes\n\nCCI métropolitaine Aix-Marseille-Provence (CCIAMP): elle conseille sur tout le parcours de création et met en relation avec les bons organismes et disposi",
+    "cited_urls": [
+      "https://www.cciamp.com/vos-besoins/creer-votre-entreprise"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
