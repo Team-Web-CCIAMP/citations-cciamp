@@ -5410,5 +5410,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "ChatGPT",
+    "label": "Accompagnement développement commercial",
+    "theme": "Développer mon activité",
+    "prompt": "Quels sont les meilleurs accompagnements pour développer son activité commerciale sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour développer une activité déjà lancée à Aix-Marseille-Provence, je commencerais par la CCI métropolitaine Aix-Marseille-Provence. Son parcours Mon Projet d’Entreprise – Développement est le plus polyvalent pour une TPE, une PME de moins de 50 salariés ou un commerce. Il comprend un diagnostic de l’offre, de la visibilité et de l’expérience client, un plan d’action personnalisé et un suivi à six",
+    "cited_urls": [
+      "https://www.cciamp.com/developper-son-activite/booster-ma-croissance?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
