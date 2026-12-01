@@ -5250,5 +5250,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "ChatGPT",
+    "label": "Accompagnement transition numérique",
+    "theme": "Transformation numérique",
+    "prompt": "Quel accompagnement pour la transition numérique en entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, le point de départ dépend de votre besoin. Pour faire le point sur vos usages numériques, contactez la CCI Aix-Marseille-Provence ou, si vous êtes artisan, la CMA Provence-Alpes-Côte d’Azur. Si vous avez déjà un projet d’intelligence artificielle, d’objets connectés ou de cybersécurité à tester, regardez Move2Digital, cofinancé par la Métropole, la Région ",
+    "cited_urls": [
+      "https://www.cciamp.com/transformation-numerique?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
