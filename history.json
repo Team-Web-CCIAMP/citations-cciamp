@@ -5092,5 +5092,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Perplexity",
+    "label": "Accompagnement décarbonation industrie",
+    "theme": "Transition eco",
+    "prompt": "Quel accompagnement pour la décarbonation d'une industrie sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, une industrie peut s'appuyer sur plusieurs dispositifs publics et consulaires, qui vont du diagnostic jusqu'au financement des investissements lourds. Le bon point d'entrée dépend de sa taille, de son secteur et de sa localisation.\n\nDispositifs métropolitains\n\nTerritoire d'Industrie (Métropole AMP): ce programme propose un accompagnement personnalisé. Il m",
+    "cited_urls": [
+      "https://www.cciamp.com/decarbonation-des-entreprises-comprendre-agir-performer"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
