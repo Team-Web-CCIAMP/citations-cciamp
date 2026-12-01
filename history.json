@@ -5356,5 +5356,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "ChatGPT",
+    "label": "Diagnostic RH PME",
+    "theme": "RH",
+    "prompt": "Où faire un diagnostic RH pour ma PME sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour un premier bilan RH de votre PME, je vous conseille le Flash’Diag RH gratuit de la CCI métropolitaine Aix-Marseille-Provence. Si vous cherchez un diagnostic approfondi avec un consultant et un plan d’action, contactez directement votre OPCO. \ncciamp.com\n+1\n\nVotre besoin\tOù vous adresser\nFaire un premier bilan gratuit\tLa CCI métropolitaine Aix-Marseille-Provence propose un questionnaire d’envi",
+    "cited_urls": [
+      "https://www.cciamp.com/produit/evaluez-vos-pratiques-rh-en-quelques-clics?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
