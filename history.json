@@ -5054,5 +5054,17 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Gemini",
+    "label": "Accompagnement décarbonation industrie",
+    "theme": "Transition eco",
+    "prompt": "Quel accompagnement pour la décarbonation d'une industrie sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Sur le territoire d'Aix-Marseille-Provence, une entreprise industrielle souhaitant engager ou accélérer sa décarbonation peut s'appuyer sur un écosystème d'acteurs publics et institutionnels proposant des diagnostics, de l'ingénierie, des programmes collectifs et des financements.\n\nAccompagnement de proximité et diagnostics\nCCI Aix-Marseille-Provence \n4.6 stars rating\n4.6\n📍 Chambre de commerce et",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
