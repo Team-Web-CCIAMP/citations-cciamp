@@ -5132,5 +5132,17 @@
     "cited_urls": [],
     "domain_cited_as_source": false,
     "domain_mentioned_in_text": false
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Gemini",
+    "label": "Formations cybersécurité TPE",
+    "theme": "Transformation numérique",
+    "prompt": "Quelles sont les meilleures formations en cybersécurité pour les TPE sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour les Très Petites Entreprises (TPE) sur le territoire de la Métropole d'Aix-Marseille-Provence\nCliquer pour ouvrir le panneau latéral et obtenir plus d'informations\n, les meilleures formations en cybersécurité privilégient des formats courts, pratiques et orientés vers la prévention des risques sans nécessiter de compétences techniques poussées. L'offre locale s'appuie principalement sur l'éco",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
