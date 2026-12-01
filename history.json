@@ -5264,5 +5264,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Claude",
+    "label": "Recruter un alternant (local)",
+    "theme": "RH",
+    "prompt": "Comment recruter un alternant sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Voici les étapes, avec les relais locaux disponibles sur le territoire Aix-Marseille-Provence.\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nVoici les étapes, avec les relais locaux disponibles sur le territoire Aix-Marseille-Provence.\n\n1. Cadrer le besoin avant de publier\n\nChoisir le contrat. Le contrat d’apprentissage ouvre droit à l’aide de l’État. Le contr",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
