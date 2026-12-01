@@ -5302,5 +5302,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "ChatGPT",
+    "label": "Recruter un alternant (local)",
+    "theme": "RH",
+    "prompt": "Comment recruter un alternant sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour recruter un alternant à Aix-Marseille-Provence, contactez un centre de formation d’apprentis (CFA) qui prépare au métier visé et publiez votre offre en parallèle sur La bonne alternance. Le CFA peut vous aider à préciser le profil, confirmer le rythme de formation et relayer l’offre auprès de ses candidats. \nMinistère du Travail et des Solidarités\n+1\n\n1. Définir le poste et trouver des candid",
+    "cited_urls": [
+      "https://www.cciamp.com/recruter-un-apprenti?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
