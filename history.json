@@ -5144,5 +5144,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Perplexity",
+    "label": "Formations cybersécurité TPE",
+    "theme": "Transformation numérique",
+    "prompt": "Quelles sont les meilleures formations en cybersécurité pour les TPE sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Réponse courte\n\nPour une TPE d'Aix-Marseille-Provence, les offres les plus adaptées sont celles de la CCI Aix-Marseille-Provence (CCIAMP). Elles sont organisées en deux niveaux: une sensibilisation courte pour tous, puis un parcours certifiant pour former un référent cyber. Ces informations viennent des pages de la CCIAMP, qui est l'organisme qui vend ces formations. Je n'ai pas vérifié leur quali",
+    "cited_urls": [
+      "https://www.cciamp.com/transformation-numerique/me-proteger-des-cybermenaces"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
