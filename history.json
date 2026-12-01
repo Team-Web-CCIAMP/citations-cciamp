@@ -5344,5 +5344,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Gemini",
+    "label": "Diagnostic RH PME",
+    "theme": "RH",
+    "prompt": "Où faire un diagnostic RH pour ma PME sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour réaliser un diagnostic RH sur le territoire Aix-Marseille-Provence, vous pouvez vous appuyer sur un accompagnement institutionnel (notamment pour un premier repérage ou un cofinancement public via le dispositif PCRH — Prestation de Conseil en Ressources Humaines, accessible aux entreprises de moins de 250 salariés) ou faire appel directement à un cabinet de conseil RH local.\n\nAccompagnement i",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
