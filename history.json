@@ -5502,5 +5502,17 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Perplexity",
+    "label": "Développer son réseau professionnel",
+    "theme": "Développer mon activité",
+    "prompt": "Comment développer son réseau professionnel en Provence ?",
+    "status": "ok",
+    "excerpt": "Pour développer votre réseau en Provence, fixez d'abord des objectifs précis. Ensuite, activez votre entourage, fréquentez les réseaux d'affaires et les événements locaux, puis entretenez les contacts, en ligne comme en personne. Ces conseils s'appuient sur des sources en partie générales (Bpifrance Création) et en partie locales (CCI Côte d'Azur, Newton Offices pour Aix).\n\n1. Cadrer votre démarch",
+    "cited_urls": [],
+    "domain_cited_as_source": false,
+    "domain_mentioned_in_text": false
   }
 ]
