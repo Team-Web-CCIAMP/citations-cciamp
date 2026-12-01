@@ -5330,5 +5330,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Perplexity",
+    "label": "Diagnostic RH PME",
+    "theme": "RH",
+    "prompt": "Où faire un diagnostic RH pour ma PME sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Le plus simple est de commencer par le Flash'Diag RH de la CCI métropolitaine Aix-Marseille-Provence. Il est gratuit. Si vous voulez un audit plus poussé, vous pouvez ensuite passer par un cabinet RH local.\n\nOption gratuite : CCI AMP\n\nLe Flash'Diag RH est un questionnaire en ligne d'environ 10 minutes. Il produit un profil RH personnalisé et une synthèse commentée, que vous discutez avec une conse",
+    "cited_urls": [
+      "https://www.cciamp.com/produit/evaluez-vos-pratiques-rh-en-quelques-clics"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
