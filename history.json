@@ -5042,5 +5042,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Gemini",
+    "label": "Meilleurs dispositifs transition écologique",
+    "theme": "Transition eco",
+    "prompt": "Quels sont les meilleurs dispositifs pour un accompagnement à la transition écologique d'une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Sur le territoire d'Aix-Marseille-Provence, les entreprises bénéficient de dispositifs d'accompagnement, de conseil et de financement portés par les acteurs consulaires, régionaux, métropolitains et nationaux. Voici les principaux leviers structurants pour engager ou accélérer une transition écologique.\n\nAccompagnement consulaire et diagnostics de proximité\nCCI Aix-Marseille-Provence (CCIAMP)\n4.6 ",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
