@@ -4950,5 +4950,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Claude",
+    "label": "Comment immatriculer une entreprise",
+    "theme": "Formalités",
+    "prompt": "Comment immatriculer une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Depuis 2023, l'immatriculation ne dépend plus du territoire : l'INPI a lancé le guichet unique le 1er janvier 2023, et depuis le 30 juin 2023 toutes les formal…\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nDepuis 2023, l’immatriculation ne dépend plus du territoire : l’INPI a lancé le guichet unique le 1er janvier 2023, et depuis le 30 juin 2023 toutes les fo",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
