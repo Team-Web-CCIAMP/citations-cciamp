@@ -5464,5 +5464,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "ChatGPT",
+    "label": "Formation techniques de vente",
+    "theme": "Développer mon activité",
+    "prompt": "Où suivre une formation en techniques de vente sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour une formation courte en techniques de vente, vous pouvez regarder du côté de la CMA à Aix-en-Provence, de Lexom à Aubagne ou Marseille, et de la CCI dans quatre villes de la métropole. Pour obtenir un titre professionnel, le GRETA propose un parcours à Marseille.\n\nOù\tFormation\tDates et tarif\nAix-en-Provence · CMA PACA, 2 rue de la Fourane\tPerfectionner son accueil et ses techniques de vente. ",
+    "cited_urls": [
+      "https://formationpro.cciamp.com/formations/marketing-relation-client-negociation-vente/negociation-commerciale-et-vente/?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
