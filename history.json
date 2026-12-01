@@ -4830,5 +4830,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "ChatGPT",
+    "label": "Meilleurs organismes reprise entreprise",
+    "theme": "Reprise d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la reprise d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Je commencerais par la CCI Aix-Marseille-Provence pour reprendre un commerce, une entreprise de services ou une PME industrielle, et par la Chambre de métiers et de l’artisanat pour une entreprise artisanale. Ensuite, le bon interlocuteur dépend surtout de votre besoin immédiat : trouver une entreprise, financer l’achat ou être accompagné après la reprise. \nParcours Mon Projet d’Entreprise Reprise",
+    "cited_urls": [
+      "https://www.cciamp.com/produit/accompagnement-la-reprise-dentreprise-parcours-mon-projet-dentreprise-reprise?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
