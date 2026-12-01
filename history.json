@@ -5478,5 +5478,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Gemini",
+    "label": "Développer son réseau professionnel",
+    "theme": "Développer mon activité",
+    "prompt": "Comment développer son réseau professionnel en Provence ?",
+    "status": "ok",
+    "excerpt": "Pour développer votre réseau professionnel en Provence (principalement autour des bassins d'emploi d'Aix-Marseille, Toulon et Avignon), il est efficace de combiner les réseaux économiques institutionnels, les écosystèmes sectoriels locaux et les approches informelles adaptées à la culture d'affaires de la région.\n\n1. Les réseaux d'affaires et institutions incontournables\n\nLes clubs d'entrepreneurs",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
