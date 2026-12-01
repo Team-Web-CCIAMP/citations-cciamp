@@ -4806,5 +4806,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Claude",
+    "label": "Meilleurs organismes reprise entreprise",
+    "theme": "Reprise d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la reprise d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Il n'y a pas vraiment de « meilleur » organisme dans l'absolu.\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nIl n’y a pas vraiment de « meilleur » organisme dans l’absolu. Le bon choix dépend de la taille de la cible, du profil du repreneur et du besoin principal (formation, financement, mise en relation, mentorat). Voici les acteurs incontournables du territo",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
