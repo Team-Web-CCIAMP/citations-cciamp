@@ -4884,5 +4884,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "ChatGPT",
+    "label": "Meilleurs organismes transmission entreprise",
+    "theme": "Transmission d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la transmission d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Pour transmettre une entreprise sur la métropole Aix-Marseille-Provence, je commencerais par la CCI Aix-Marseille-Provence pour un commerce, une société de services ou une PME industrielle, et par la CMA Provence-Alpes-Côte d’Azur pour une entreprise artisanale. Le C.R.A. est un bon deuxième interlocuteur si votre priorité est de trouver un repreneur pour une PME. \nCCI Provence Alpes Côte d'Azur\n+",
+    "cited_urls": [
+      "https://www.cciamp.com/produit/accompagnement-la-reprise-dentreprise-parcours-mon-projet-dentreprise-reprise?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
