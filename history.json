@@ -4910,5 +4910,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Claude",
+    "label": "Meilleurs organismes formalités entreprise",
+    "theme": "Formalités",
+    "prompt": "Quels sont les meilleurs organismes pour les formalités d'entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Depuis 2023, il n'y a plus qu'une seule porte d'entrée officielle.\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nDepuis 2023, il n’y a plus qu’une seule porte d’entrée officielle. Sur le territoire, les « bons organismes » sont surtout ceux qui vous accompagnent jusqu’à ce dépôt.\n\n1. Le point de passage obligatoire : le Guichet unique (INPI)\nDepuis le 1er janv",
+    "cited_urls": [
+      "https://www.cciamp.com/sites/g/files/mwbcuj1081/files/2025-06/A4-Rapport-Activite-2024_CCIAMP_compressed.pdf"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
