@@ -5078,5 +5078,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "ChatGPT",
+    "label": "Accompagnement décarbonation industrie",
+    "theme": "Transition eco",
+    "prompt": "Quel accompagnement pour la décarbonation d'une industrie sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour un site industriel d’Aix-Marseille-Provence, le premier interlocuteur est Territoire d’Industrie, piloté par la Métropole. L’équipe peut vous orienter vers le bon diagnostic, les aides à l’investissement et les partenaires industriels locaux. Le contact publié est Adrien Blain, chef de projets transition écologique et Territoire d’Industrie, au 06 22 82 22 10 ou à adrien.blain@ampmetropole.fr",
+    "cited_urls": [
+      "https://www.cciamp.com/actualite/mon-parcours-economies-denergie-un-accompagnement-gratuit-pour-reduire-durablement-vos?utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
