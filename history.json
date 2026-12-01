@@ -5158,5 +5158,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Gemini",
+    "label": "Accompagnement transition numérique",
+    "theme": "Transformation numérique",
+    "prompt": "Quel accompagnement pour la transition numérique en entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Sur le territoire d'Aix-Marseille-Provence, plusieurs guichets publics et réseaux consulaires proposent des diagnostics, du conseil personnalisé et des cofinancements pour la transition numérique des TPE et PME.\n   \nAgence & Développeur IA à Marseille\n\n1. Les dispositifs et interlocuteurs clés\n\nCCI Aix-Marseille-Provence (CCIAMP) :\n Point d'entrée principal pour les commerces, services et industri",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
