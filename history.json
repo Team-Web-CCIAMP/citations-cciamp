@@ -5316,5 +5316,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-01",
+    "llm": "Claude",
+    "label": "Diagnostic RH PME",
+    "theme": "RH",
+    "prompt": "Où faire un diagnostic RH pour ma PME sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Plusieurs portes d'entrée existent sur le territoire, selon le profil de l'entreprise et le budget.\nRecherche sur le web effectuée\n\nRecherche sur le web effectuée\n\nPlusieurs portes d’entrée existent sur le territoire, selon le profil de l’entreprise et le budget.\n\n1. La PCRH via votre OPCO (dispositif public cofinancé)\nC’est l’option la plus structurée pour une PME. La prestati",
+    "cited_urls": [
+      "mailto:service.client@cciamp.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
