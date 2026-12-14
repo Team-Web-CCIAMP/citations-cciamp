@@ -5248,5 +5248,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-14",
+    "llm": "ChatGPT",
+    "label": "Meilleurs organismes reprise entreprise",
+    "theme": "Reprise d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la reprise d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, il existe plusieurs organismes de qualité pour accompagner un projet de reprise d’entreprise. Certains sont spécialisés dans la recherche d’entreprises à céder, d’autres dans le financement, la négociation ou l’accompagnement du futur dirigeant.\n\nSi votre objectif est de reprendre une TPE ou une PME existante, voici les organismes que je privilégierais.\n\n1",
+    "cited_urls": [
+      "https://www.cciamp.com/sites/g/files/mwbcuj1081/files/2025-07/MPE-REPRISE-PLAQUETTE-2025-2029.pdf?utm_source=chatgpt.com#page=2"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
