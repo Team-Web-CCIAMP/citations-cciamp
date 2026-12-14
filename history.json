@@ -5302,5 +5302,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-14",
+    "llm": "ChatGPT",
+    "label": "Meilleurs organismes transmission entreprise",
+    "theme": "Transmission d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la transmission d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, plusieurs organismes proposent un accompagnement à la transmission d’entreprise. Les plus pertinents dépendent de la taille de l’entreprise, de son secteur d’activité et du type de transmission envisagé (cession à un tiers, transmission familiale ou reprise par les salariés).\n\n1. Les organismes à privilégier\n\nVoici ma sélection, par pertinence et complémen",
+    "cited_urls": [
+      "https://www.cciamp.com/sites/g/files/mwbcuj1081/files/2025-07/MPE-TRANSMISSION-%20PLAQUETTE-2025-2029.pdf?utm_source=chatgpt.com#page=2"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
