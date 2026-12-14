@@ -5222,5 +5222,19 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-14",
+    "llm": "Claude",
+    "label": "Meilleurs organismes reprise entreprise",
+    "theme": "Reprise d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la reprise d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Je recherche les acteurs de la reprise d'entreprise sur le territoire Aix-Marseille-Provence.\n\nJe recherche les acteurs de la reprise d’entreprise sur le territoire Aix-Marseille-Provence.\n\nRecherché sur le web\n\nRecherché sur le web\n\nIl n’existe pas de classement officiel des « meilleurs » organismes. Le bon interlocuteur dépend surtout de la taille de l’entreprise à reprendre ",
+    "cited_urls": [
+      "https://www.cciamp.com/sites/g/files/mwbcuj1081/files/2025-06/A4-Rapport-Activite-2024_CCIAMP_compressed.pdf"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
