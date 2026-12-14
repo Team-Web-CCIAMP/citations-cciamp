@@ -5276,5 +5276,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-14",
+    "llm": "Claude",
+    "label": "Meilleurs organismes transmission entreprise",
+    "theme": "Transmission d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la transmission d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Je fais quelques recherches sur les acteurs de la transmission/reprise sur le territoire.\nRecherche d'organisations d'accompagnement à la transmission d'entreprise.\nRecherche d'organisations d'accompagnement à la transmission d'entreprise.\n\nJe fais quelques recherches sur les acteurs de la transmission/reprise sur le territoire.\n\nRecherché sur le web\n\nRecherché sur le web\n\nIl n",
+    "cited_urls": [
+      "https://www.cciamp.com/sites/g/files/mwbcuj1081/files/2025-06/A4-Rapport-Activite-2024_CCIAMP_compressed.pdf"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
