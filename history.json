@@ -5210,5 +5210,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-14",
+    "llm": "Perplexity",
+    "label": "Meilleurs organismes reprise entreprise",
+    "theme": "Reprise d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la reprise d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, les principaux organismes sont la CCI métropolitaine (CCIAMP), la CMA pour l'artisanat, les réseaux de financement et de mentorat (BGE, Initiative, Réseau Entreprendre, France Active) et les agences de développement économique.\n\nAccompagnement généraliste\n\nCCI métropolitaine Aix-Marseille-Provence (CCIAMP) : ses conseillers experts en reprise vous suivent ",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
