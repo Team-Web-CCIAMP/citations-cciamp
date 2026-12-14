@@ -5368,5 +5368,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-14",
+    "llm": "Perplexity",
+    "label": "Comment immatriculer une entreprise",
+    "theme": "Formalités",
+    "prompt": "Comment immatriculer une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Pour immatriculer une entreprise dans le territoire Aix-Marseille-Provence, il faut passer en ligne par le Guichet unique des formalités d'entreprises. Vous pouvez aussi confier le dossier à la CCI métropolitaine Aix-Marseille-Provence (CCIAMP), qui dispose d'un CFE et de juristes.\n\nLe cadre général\n\nDepuis le 1er janvier 2023, les formalités de création, de modification et de cessation se font un",
+    "cited_urls": [
+      "https://www.cciamp.com/immatriculation-entreprise-individuelle"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
