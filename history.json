@@ -5236,5 +5236,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-14",
+    "llm": "Gemini",
+    "label": "Meilleurs organismes reprise entreprise",
+    "theme": "Reprise d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la reprise d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Sur le territoire de la Métropole Aix-Marseille-Provence, plusieurs organismes publics, consulaires et associatifs accompagnent les repreneurs et cédants d'entreprises, couvrant la mise en relation, la structuration du dossier, le conseil stratégique et le financement.\n\nChambres consulaires et mise en relation\nCCI Aix-Marseille-Provence (CCIAMP)\n4.6 stars rating\n4.6\nChambre de commerce et d'indust",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
