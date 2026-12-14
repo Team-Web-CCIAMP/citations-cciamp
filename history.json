@@ -5158,5 +5158,19 @@
     "cited_urls": [],
     "domain_cited_as_source": false,
     "domain_mentioned_in_text": false
+  },
+  {
+    "date": "2026-12-14",
+    "llm": "Perplexity",
+    "label": "Meilleurs organismes création entreprise",
+    "theme": "Création d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la création d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, l'accompagnement repose sur la Métropole, les chambres consulaires et un réseau d'associations spécialisées dans l'accompagnement et le financement. Le bon interlocuteur dépend de votre profil : commerce ou artisanat, startup innovante, ou micro-entreprise avec un besoin de financement.\n\nPortes d'entrée institutionnelles\n\nMétropole Aix-Marseille-Provence (",
+    "cited_urls": [
+      "http://www.cciamp.com/vos-besoins/creer-votre-entreprise"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
