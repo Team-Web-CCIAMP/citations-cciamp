@@ -5262,5 +5262,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-14",
+    "llm": "Perplexity",
+    "label": "Meilleurs organismes transmission entreprise",
+    "theme": "Transmission d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la transmission d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, les principaux acteurs sont la CCI métropolitaine (CCIAMP) pour les TPE/PME commerciales, de services et industrielles, la CMA pour l'artisanat et Provence Promotion pour les projets repérés par l'agence de développement. Ils s'appuient sur un réseau de professionnels du chiffre et du droit.\n\nOrganismes de référence\n\nCCI métropolitaine Aix-Marseille-Proven",
+    "cited_urls": [
+      "https://www.cciamp.com/actualite/des-partenariats-au-service-des-entrepreneurs-et-des-chefs-dentreprises"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
