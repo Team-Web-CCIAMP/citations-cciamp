@@ -5436,5 +5436,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-14",
+    "llm": "ChatGPT",
+    "label": "Meilleurs dispositifs transition écologique",
+    "theme": "Transition eco",
+    "prompt": "Quels sont les meilleurs dispositifs pour un accompagnement à la transition écologique d'une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence (AMP), plusieurs dispositifs permettent aux entreprises de bénéficier d’un accompagnement à la transition écologique, depuis le diagnostic initial jusqu’au financement des investissements.\n\nLes plus intéressants sont, à mon sens, ceux qui combinent expertise technique, accompagnement personnalisé, financement public et ancrage territorial.\n\nVoici ma sélecti",
+    "cited_urls": [
+      "https://www.cciamp.com/transition-ecologique-rse?trk=public_post_comment-text&utm_source=chatgpt.com"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
