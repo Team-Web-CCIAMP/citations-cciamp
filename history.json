@@ -5172,5 +5172,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-14",
+    "llm": "Claude",
+    "label": "Meilleurs organismes création entreprise",
+    "theme": "Création d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la création d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Je fais une recherche pour vérifier les structures actives aujourd'hui sur le territoire.\n\nJe fais une recherche pour vérifier les structures actives aujourd’hui sur le territoire.\n\nRecherché sur le web\n\nRecherché sur le web\n\nAucun organisme n’est « le meilleur » dans l’absolu. Le bon choix dépend du profil du créateur et du stade de son projet. Voici les principaux acteurs du ",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
