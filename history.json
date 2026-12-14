@@ -5422,5 +5422,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-14",
+    "llm": "Perplexity",
+    "label": "Meilleurs dispositifs transition écologique",
+    "theme": "Transition eco",
+    "prompt": "Quels sont les meilleurs dispositifs pour un accompagnement à la transition écologique d'une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Il n'existe pas de dispositif unique « meilleur » sur le territoire Aix-Marseille-Provence. Le bon choix dépend de la taille de l'entreprise, de son secteur et de la maturité de sa démarche. Voici les principaux dispositifs, classés par porteur.\n\nGuichet d'orientation : la Métropole\n\nLa Métropole Aix-Marseille-Provence propose Réseau Eco, avec 25 développeurs économiques territoriaux. Ils orienten",
+    "cited_urls": [
+      "http://www.cciamp.com/transition-ecologique-rse"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
