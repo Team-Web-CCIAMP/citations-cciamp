@@ -5394,5 +5394,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-15",
+    "llm": "Claude",
+    "label": "Comment immatriculer une entreprise",
+    "theme": "Formalités",
+    "prompt": "Comment immatriculer une entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Partout en France, Aix-Marseille-Provence compris, une entreprise s'immatricule en ligne.\nPréparation du dépôt en ligne sur le guichet unique\nRecherche web effectuée, page lue\n\nRecherche web effectuée, page lue\n\nPartout en France, Aix-Marseille-Provence compris, une entreprise s’immatricule en ligne. Le territoire ne change pas la démarche. Il change seulement les interlocuteur",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
