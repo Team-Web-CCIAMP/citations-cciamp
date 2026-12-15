@@ -5340,5 +5340,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-15",
+    "llm": "Claude",
+    "label": "Meilleurs organismes formalités entreprise",
+    "theme": "Formalités",
+    "prompt": "Quels sont les meilleurs organismes pour les formalités d'entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Je vérifie l'état actuel des choses (guichet unique, offres locales) avant de répondre.\nRecherche des formalités au guichet unique\n\n\nJe vérifie l’état actuel des choses (guichet unique, offres locales) avant de répondre.\n\nRecherche web effectuée\n\n\nIl n’y a pas vraiment de « meilleur » organisme. Tout dépend de l’activité et du niveau d’accompagnement voulu. Le dépôt, lui, se f",
+    "cited_urls": [
+      "https://www.cciamp.com/sites/g/files/mwbcuj1081/files/2025-06/A4-Rapport-Activite-2024_CCIAMP_compressed.pdf"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
