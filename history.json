@@ -5326,5 +5326,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-15",
+    "llm": "ChatGPT",
+    "label": "Meilleurs organismes formalités entreprise",
+    "theme": "Formalités",
+    "prompt": "Quels sont les meilleurs organismes pour les formalités d'entreprise sur le territoire Aix-Marseille-Provence ?",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, plusieurs organismes se distinguent pour accompagner les entrepreneurs dans leurs formalités de création, de modification et de cessation d’activité.\n\nLe meilleur interlocuteur dépend de votre secteur d’activité et du niveau d’accompagnement souhaité.\n\n1. Les meilleurs organismes du territoire\nOrganisme\tSpécialité\tMon avis\nCCI Aix-Marseille-Provence\tCommer",
+    "cited_urls": [
+      "https://www.cciamp.com/sites/g/files/mwbcuj1081/files/2025-10/Tarifs%20des%20prestations%20CCIAMP%202025%20-%20Vot%C3%A9s%20en%20AG%20du%2003-10-2025.pdf?utm_source=chatgpt.com#page=7"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
