@@ -5184,5 +5184,17 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-15",
+    "llm": "Claude",
+    "label": "Meilleurs organismes création entreprise",
+    "theme": "Création d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la création d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Il n'y a pas une structure « meilleure » pour tout le monde.\nRédaction d'une réponse structurée en français\nRecherche web effectuée\n\nRecherche web effectuée\n\nIl n’y a pas une structure « meilleure » pour tout le monde. Le bon interlocuteur dépend surtout du profil du projet : classique, innovant, ESS, artisanal, ou porté par un jeune. Voici les acteurs principaux sur le territo",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
