@@ -5262,5 +5262,17 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-15",
+    "llm": "Perplexity",
+    "label": "Meilleurs organismes transmission entreprise",
+    "theme": "Transmission d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la transmission d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Pour transmettre une entreprise sur Aix-Marseille-Provence, les principaux interlocuteurs sont la CCI métropolitaine (commerce, services, industrie), la CMA (artisanat) et Provence Promotion. Les experts-comptables, avocats et notaires complètent ce réseau.\n\nOrganismes publics et consulaires\n\nCCI métropolitaine Aix-Marseille-Provence (CCIAMP) : c'est l'interlocuteur généraliste. Elle propose le pa",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
