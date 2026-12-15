@@ -5172,5 +5172,17 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-15",
+    "llm": "Gemini",
+    "label": "Meilleurs organismes création entreprise",
+    "theme": "Création d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la création d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, l'écosystème d'accompagnement à la création d'entreprise est dense et couvre toutes les étapes : de l'émergence de l'idée jusqu'au financement et à l'immatriculation. Voici les principaux organismes présents sur le territoire selon votre profil et la nature de votre projet.\n\nAccompagnement global, formalités et conseil\nCCI Aix-Marseille-Provence (CCIAMP)\n4",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
