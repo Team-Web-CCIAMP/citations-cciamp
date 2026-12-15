@@ -5274,5 +5274,17 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-15",
+    "llm": "Claude",
+    "label": "Meilleurs organismes transmission entreprise",
+    "theme": "Transmission d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la transmission d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Sur la métropole Aix-Marseille-Provence, plusieurs acteurs couvrent la transmission.\nRecherche web effectuée\n\nRecherche web effectuée\n\nSur la métropole Aix-Marseille-Provence, plusieurs acteurs couvrent la transmission. Ils n’ont pas tous le même rôle : certains conseillent, d’autres financent, d’autres mettent cédants et repreneurs en relation. Voici les principaux, classés pa",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
