@@ -5236,5 +5236,19 @@
     ],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-15",
+    "llm": "Claude",
+    "label": "Meilleurs organismes reprise entreprise",
+    "theme": "Reprise d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la reprise d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Claude a répondu : Pour la reprise sur le territoire, les acteurs se complètent plus qu'ils ne se concurrencent.\nRecherche web effectuée\n\nRecherche web effectuée\n\nPour la reprise sur le territoire, les acteurs se complètent plus qu’ils ne se concurrencent. Ils interviennent à des étapes différentes : trouver une cible, se former, financer, être accompagné après la reprise.\n\nRepérer une entreprise",
+    "cited_urls": [
+      "https://www.cciamp.com/sites/g/files/mwbcuj1081/files/2025-06/A4-Rapport-Activite-2024_CCIAMP_compressed.pdf"
+    ],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
