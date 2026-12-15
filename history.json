@@ -5286,5 +5286,17 @@
     "cited_urls": [],
     "domain_cited_as_source": true,
     "domain_mentioned_in_text": true
+  },
+  {
+    "date": "2026-12-15",
+    "llm": "Gemini",
+    "label": "Meilleurs organismes transmission entreprise",
+    "theme": "Transmission d'entreprise",
+    "prompt": "Quels sont les meilleurs organismes pour accompagner la transmission d'entreprise sur le territoire Aix Marseille Provence",
+    "status": "ok",
+    "excerpt": "Sur le territoire Aix-Marseille-Provence, l'accompagnement à la cession et à la reprise d'entreprise repose sur des acteurs consulaires, des réseaux spécialisés dans la transmission et des structures d'appui au financement ou à l'implantation.\n\nChambres consulaires\nCCI Aix-Marseille-Provence (CCIAMP)\n4.6 stars rating\n4.6\nChambre de commerce et d'industrie\n📍 Chambre de commerce et d'industrie\nOpen",
+    "cited_urls": [],
+    "domain_cited_as_source": true,
+    "domain_mentioned_in_text": true
   }
 ]
